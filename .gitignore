@@ -28,3 +28,5 @@ mcp/build/index.js
 mcp/package-lock.json
 
 memory-bank/*
+
+env/
